@@ -1,0 +1,11 @@
+# Caminho base do dataset
+path: C:/Users/reina/OneDrive/Área de Trabalho/projeto_porcos/dataset
+
+# Subpastas de imagens
+train: images/train
+val: images/val
+test: images/test
+
+# Classes
+names:
+  0: porco
